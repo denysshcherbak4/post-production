@@ -12,7 +12,7 @@ Derived from the supplied Post-Production Instruction and Check List. Apply to t
 
 ## Body
 - Remove any default decorative line or border under the document title; check the rendered result, including inherited Word styles.
-- Calibri 12 pt body; main section headings 14 pt, subsection headings 12 pt. Body justified; headings centered where applicable; left-align table text if justification creates gaps. Cover/internal title are left-aligned.
+- Use Calibri throughout all editable document text, including titles, headings, captions, headers, footers, table text, and footnotes. Set all text and hyperlink text to black, including inherited styles; do not recolor the supplied logo or external evidence images. Body 12 pt; main section headings 14 pt, subsection headings 12 pt. Body justified; headings centered where applicable; left-align table text if justification creates gaps. Cover/internal title are left-aligned.
 - Line spacing 1.0–1.15; one vertical space between paragraphs. Highlight only a few key messages in italics, not bold or whole paragraphs.
 - Ukrainian quotes «…», nested “…”; English “…” with nested ‘…’. Distinguish dash from hyphen.
 

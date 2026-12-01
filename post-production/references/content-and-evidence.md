@@ -19,7 +19,7 @@ Apply only the sections relevant to the document; do not fabricate missing data.
 
 ## Footnotes and citations
 - Use real page footnotes after the sentence-ending period, not inline pseudo-notes. Calibri, black, not underlined, 9–11 pt for 12 pt body, single spacing, no extra blank lines. Explain important unfamiliar terms.
-- Combine multiple sources for one claim in a single footnote separated by semicolons. Check links and source support; never fabricate references. Keep hyperlink footnotes within two lines. The guide specifies Bitly if shortening is needed; do not silently send links to it or invent short links. A descriptive hyperlink can preserve the original URL; if this does not meet the requirement, report the limitation.
+- Combine sources for one claim in a single footnote. Show each actual URL on its own line, with a semicolon after each URL except the last; use line breaks within the same footnote, not separate footnotes. Keep links clickable, black, and not underlined. Do not substitute descriptive link labels for the visible URLs. Check links and source support; never fabricate references. Keep each link within two rendered lines where possible. The guide specifies Bitly if shortening is needed; do not silently send links to it or invent short links. If a URL is too long and cannot be shortened as authorized, preserve the original and report the limitation.
 - Publication or partner documents require Zotero and Chicago 17th edition. If actual Zotero integration is unavailable, use available accurate Chicago-style citations only as a fallback and explicitly report that Zotero integration remains incomplete. Do not present manually formatted text as live Zotero citations.
 
 ## Appendices
